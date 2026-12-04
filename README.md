@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/jo%C3%A3o-vitor-m-91229b26a/"><img src="assets/pixel/interface/linkedin.svg" alt="LinkedIn" height="32" /></a>
   <a href="mailto:jvmarinhocosta@gmail.com"><img src="assets/pixel/interface/email.svg" alt="E-mail" height="32" /></a>
+  <a href="https://joaovitormarinho.com.br/"><img src="assets/pixel/interface/portfolio.svg" alt="Portfólio pessoal" height="32" /></a>
   <a href="https://github.com/jvickz?tab=repositories"><img src="assets/pixel/interface/repositorios.svg" alt="Repositórios no GitHub" height="32" /></a>
 </p>
 
@@ -144,5 +145,6 @@ Vamos conversar sobre dados e desenvolvimento?
 <p>
   <a href="https://www.linkedin.com/in/jo%C3%A3o-vitor-m-91229b26a/"><img src="assets/pixel/interface/linkedin.svg" alt="LinkedIn" height="32" /></a>
   <a href="mailto:jvmarinhocosta@gmail.com"><img src="assets/pixel/interface/email.svg" alt="E-mail" height="32" /></a>
+  <a href="https://joaovitormarinho.com.br/"><img src="assets/pixel/interface/portfolio.svg" alt="Portfólio pessoal" height="32" /></a>
   <a href="https://www.instagram.com/jvickz7/"><img src="assets/pixel/interface/instagram.svg" alt="Instagram" height="32" /></a>
 </p>
