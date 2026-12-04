@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="38" viewBox="0 0 116 38" shape-rendering="crispEdges" role="img" aria-label="Jupyter"><title>Jupyter</title>
+<path fill="#101020" d="M4 0h108v2h2v2h2v30h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2z"/>
+<path fill="#1d4d63" d="M4 2h108v2h2v29h-2v2H4v-2H2V4h2z"/>
+<path fill="#202039" d="M4 4h108v27h-2v2H4z"/>
+<path fill="#25405a" d="M4 4h31v29H4z"/>
+<path fill="#65e7ee" d="M4 4h31v2H4z M35 9h1v19h-1z"/>
+<g transform="translate(8 7) scale(1.5)" fill-rule="evenodd"><path fill="#ff995f" d="M4 4h2V3h4v1h2v1h1v1h1v2h-1V7h-2V6H5v1H3v1H2V6h1V5h1z M2 9h1v1h2v1h6v-1h2V9h1v2h-1v1h-1v1h-2v1H6v-1H4v-1H3v-1H2z"/><path fill="#c8badb" d="M11 1h2v2h-2z M1 4h2v2H1z M4 14h2v2H4z"/></g>
+<path transform="translate(41 11) scale(2)" fill="#f7f3ff" d="M2 0h3v1h-3zM3 1h2v1h-2zM3 2h2v1h-2zM3 3h2v1h-2zM3 4h2v1h-2zM0 5h2v1h-2zM3 5h2v1h-2zM1 6h3v1h-3zM6 2h1v1h-1zM9 2h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM6 4h1v1h-1zM9 4h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM7 6h3v1h-3zM11 2h3v1h-3zM11 3h1v1h-1zM14 3h1v1h-1zM11 4h3v1h-3zM11 5h1v1h-1zM11 6h1v1h-1zM16 2h1v1h-1zM19 2h1v1h-1zM16 3h1v1h-1zM19 3h1v1h-1zM17 4h3v1h-3zM19 5h1v1h-1zM16 6h3v1h-3zM22 0h1v1h-1zM22 1h1v1h-1zM21 2h3v1h-3zM22 3h1v1h-1zM22 4h1v1h-1zM22 5h1v1h-1zM22 6h2v1h-2zM26 2h2v1h-2zM25 3h1v1h-1zM28 3h1v1h-1zM25 4h4v1h-4zM25 5h1v1h-1zM26 6h3v1h-3zM30 2h1v1h-1zM32 2h1v1h-1zM30 3h2v1h-2zM30 4h1v1h-1zM30 5h1v1h-1zM30 6h1v1h-1z"/>
+</svg>
