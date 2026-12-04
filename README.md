@@ -1,4 +1,6 @@
-![João Vitor Marinho · Ciência de Dados e Engenharia de Software](assets/profile-hero.svg)
+<p align="center">
+  <img src="assets/programando.gif" width="672" alt="Programador em pixel art digitando uma consulta SQL no monitor, com a lagoa de Araruama ao fundo." />
+</p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/jo%C3%A3o-vitor-m-91229b26a/"><img src="https://img.shields.io/badge/LinkedIn-20244B?style=for-the-badge" alt="LinkedIn" /></a>
@@ -6,7 +8,7 @@
 <a href="https://github.com/jvickz?tab=repositories"><img src="https://img.shields.io/badge/Projetos-20244B?style=for-the-badge&logo=github&logoColor=A995FF" alt="Projetos no GitHub" /></a>
 </p>
 
-Sou estudante de **Ciência da Computação** e concluí a formação em **Ciência de Dados pela EBAC**. Desenvolvo projetos que conectam análise de dados, avaliação de modelos e aplicações interativas, principalmente em saúde pública e logística.
+Sou estudante de **Ciência da Computação** e concluí a formação de **Cientista de Dados pela EBAC**. Desenvolvo projetos que conectam análise de dados, avaliação de modelos e aplicações interativas, principalmente em saúde pública e logística.
 
 ## ◈ Tecnologias
 
