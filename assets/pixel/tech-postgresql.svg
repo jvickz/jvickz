@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="38" viewBox="0 0 148 38" shape-rendering="crispEdges" role="img" aria-label="PostgreSQL"><title>PostgreSQL</title>
+<path fill="#101020" d="M4 0h140v2h2v2h2v30h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2z"/>
+<path fill="#1d4d63" d="M4 2h140v2h2v29h-2v2H4v-2H2V4h2z"/>
+<path fill="#202039" d="M4 4h140v27h-2v2H4z"/>
+<path fill="#25405a" d="M4 4h31v29H4z"/>
+<path fill="#65e7ee" d="M4 4h31v2H4z M35 9h1v19h-1z"/>
+<g transform="translate(8 7) scale(1.5)" fill-rule="evenodd"><path fill="#a9d7f0" d="M3 2h3V1h5v1h3v1h1v5h-1v2h-2v3h-1v2H8v-1H7v-4H5v2H3v-1H2V8H1V4h1V3h1z"/><path fill="#47779c" d="M3 4h2v4H4V7H3z M11 3h2v1h1v3h-1v1h-2z M8 5h2v1H8z M8 9h2v4H9v-1H8z"/></g>
+<path transform="translate(41 9) scale(2)" fill="#f7f3ff" d="M0 0h4v1h-4zM16 0h2v1h-2zM36 0h3v1h-3zM41 0h2v1h-2zM46 0h1v1h-1zM0 1h2v1h-2zM3 1h1v1h-1zM16 1h2v1h-2zM35 1h2v1h-2zM38 1h1v1h-1zM41 1h1v1h-1zM43 1h1v1h-1zM46 1h1v1h-1zM0 2h2v1h-2zM3 2h1v1h-1zM6 2h2v1h-2zM11 2h3v1h-3zM15 2h4v1h-4zM21 2h3v1h-3zM25 2h4v1h-4zM31 2h3v1h-3zM35 2h2v1h-2zM40 2h2v1h-2zM43 2h1v1h-1zM46 2h1v1h-1zM0 3h4v1h-4zM6 3h1v1h-1zM8 3h1v1h-1zM11 3h1v1h-1zM16 3h2v1h-2zM21 3h1v1h-1zM23 3h1v1h-1zM26 3h3v1h-3zM31 3h1v1h-1zM33 3h1v1h-1zM36 3h3v1h-3zM40 3h2v1h-2zM43 3h1v1h-1zM46 3h1v1h-1zM0 4h2v1h-2zM5 4h2v1h-2zM8 4h1v1h-1zM11 4h3v1h-3zM16 4h2v1h-2zM20 4h2v1h-2zM23 4h1v1h-1zM26 4h1v1h-1zM30 4h4v1h-4zM38 4h1v1h-1zM40 4h2v1h-2zM43 4h1v1h-1zM46 4h1v1h-1zM0 5h2v1h-2zM6 5h1v1h-1zM8 5h1v1h-1zM13 5h1v1h-1zM16 5h2v1h-2zM21 5h1v1h-1zM23 5h1v1h-1zM26 5h1v1h-1zM31 5h1v1h-1zM35 5h2v1h-2zM38 5h1v1h-1zM41 5h1v1h-1zM43 5h1v1h-1zM46 5h1v1h-1zM0 6h2v1h-2zM6 6h2v1h-2zM11 6h3v1h-3zM17 6h2v1h-2zM21 6h3v1h-3zM25 6h3v1h-3zM31 6h3v1h-3zM36 6h3v1h-3zM41 6h2v1h-2zM46 6h3v1h-3zM23 7h1v1h-1zM43 7h1v1h-1zM21 8h2v1h-2zM43 8h1v1h-1z"/>
+</svg>

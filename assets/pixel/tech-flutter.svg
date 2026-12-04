@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="38" viewBox="0 0 116 38" shape-rendering="crispEdges" role="img" aria-label="Flutter"><title>Flutter</title>
+<path fill="#101020" d="M4 0h108v2h2v2h2v30h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2z"/>
+<path fill="#49416e" d="M4 2h108v2h2v29h-2v2H4v-2H2V4h2z"/>
+<path fill="#202039" d="M4 4h108v27h-2v2H4z"/>
+<path fill="#33284f" d="M4 4h31v29H4z"/>
+<path fill="#b8a3ff" d="M4 4h31v2H4z M35 9h1v19h-1z"/>
+<g transform="translate(8 7) scale(1.5)" fill-rule="evenodd"><path fill="#72e3ef" d="M9 1h5v1L5 11 2 8z"/><path fill="#49b7ed" d="M10 7h5l-6 6-3-3z"/><path fill="#2483c0" d="M8 9l5 5v1H8l-3-3z"/></g>
+<path transform="translate(41 11) scale(2)" fill="#f7f3ff" d="M0 0h3v1h-3zM5 0h2v1h-2zM15 0h2v1h-2zM20 0h2v1h-2zM0 1h1v1h-1zM6 1h1v1h-1zM15 1h2v1h-2zM20 1h2v1h-2zM0 2h1v1h-1zM6 2h1v1h-1zM9 2h2v1h-2zM12 2h1v1h-1zM14 2h4v1h-4zM19 2h4v1h-4zM25 2h3v1h-3zM29 2h4v1h-4zM0 3h3v1h-3zM6 3h1v1h-1zM9 3h2v1h-2zM12 3h1v1h-1zM15 3h2v1h-2zM20 3h2v1h-2zM25 3h1v1h-1zM27 3h1v1h-1zM30 3h3v1h-3zM0 4h1v1h-1zM6 4h1v1h-1zM9 4h2v1h-2zM12 4h1v1h-1zM15 4h2v1h-2zM20 4h2v1h-2zM24 4h4v1h-4zM30 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h2v1h-2zM12 5h1v1h-1zM15 5h2v1h-2zM20 5h2v1h-2zM25 5h1v1h-1zM30 5h1v1h-1zM0 6h1v1h-1zM5 6h3v1h-3zM10 6h3v1h-3zM16 6h2v1h-2zM21 6h2v1h-2zM25 6h3v1h-3zM29 6h3v1h-3z"/>
+</svg>

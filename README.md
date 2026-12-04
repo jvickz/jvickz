@@ -12,30 +12,68 @@ Sou estudante de **Ciência da Computação** e concluí a formação de **Cient
 
 <h2><img src="assets/pixel/interface/tecnologias.svg" alt="Tecnologias" height="38" /></h2>
 
-<h3>Dados e análise</h3>
+<h3>Análise de dados e aprendizado de máquina</h3>
 
 <p>
   <img src="assets/pixel/tech-python.svg" alt="Python" height="38" />
-  <img src="assets/pixel/tech-sql.svg" alt="SQL / MySQL" height="38" />
+  <img src="assets/pixel/tech-pandas.svg" alt="pandas" height="38" />
   <img src="assets/pixel/tech-jupyter.svg" alt="Jupyter" height="38" />
-  <img src="assets/pixel/tech-r.svg" alt="R" height="38" />
 </p>
 
-<h3>Desenvolvimento e versionamento</h3>
+Uso NumPy e SciPy na análise de dados. Trabalho com scikit-learn e XGBoost em classificação, imbalanced-learn para lidar com classes desbalanceadas e K-means para segmentação. Em previsões, avalio os modelos com validação temporal.
+
+<h3>Visualização de dados e mapas</h3>
+
+<p>
+  <img src="assets/pixel/tech-power-bi.svg" alt="Power BI" height="38" />
+  <img src="assets/pixel/tech-qgis.svg" alt="QGIS" height="38" />
+</p>
+
+Crio gráficos com Matplotlib, Seaborn e Plotly e monto painéis interativos com Streamlit.
+
+<h3>Aplicações web e APIs</h3>
 
 <p>
   <img src="assets/pixel/tech-javascript.svg" alt="JavaScript" height="38" />
-  <img src="assets/pixel/tech-html.svg" alt="HTML" height="38" />
-  <img src="assets/pixel/tech-css.svg" alt="CSS" height="38" />
-  <img src="assets/pixel/tech-c.svg" alt="C" height="38" />
-  <img src="assets/pixel/tech-cpp.svg" alt="C++" height="38" />
-  <img src="assets/pixel/tech-git.svg" alt="Git" height="38" />
+  <img src="assets/pixel/tech-typescript.svg" alt="TypeScript" height="38" />
+  <img src="assets/pixel/tech-react.svg" alt="React" height="38" />
+  <img src="assets/pixel/tech-spring-boot.svg" alt="Spring Boot" height="38" />
 </p>
+
+No front-end, trabalho com HTML, CSS, Next.js, Vite e Tailwind CSS. No back-end, desenvolvo APIs com Java e Spring Boot ou com Python e FastAPI.
+
+<h3>Aplicações desktop, mobile e jogos</h3>
+
+<p>
+  <img src="assets/pixel/tech-java.svg" alt="Java" height="38" />
+  <img src="assets/pixel/tech-flutter.svg" alt="Flutter" height="38" />
+  <img src="assets/pixel/tech-cpp.svg" alt="C++" height="38" />
+</p>
+
+Uso JavaFX e PySide6 (Qt) no desktop, Dart com Flutter no mobile e GDScript com Godot em jogos. Também trabalho com C e C++ e levo código compilado ao navegador com WebAssembly.
+
+<h3>Bancos de dados</h3>
+
+<p>
+  <img src="assets/pixel/tech-sql.svg" alt="SQL" height="38" />
+  <img src="assets/pixel/tech-postgresql.svg" alt="PostgreSQL" height="38" />
+</p>
+
+Uso SQLite em aplicações locais e Supabase em projetos com PostgreSQL. Trabalho com SQLAlchemy para acessar dados e Flyway para versionar mudanças no banco. No RecompraLab, uso PyArrow para trabalhar com arquivos Parquet.
+
+<h3>Versionamento, testes e entrega</h3>
+
+<p>
+  <img src="assets/pixel/tech-git.svg" alt="Git" height="38" />
+  <img src="assets/pixel/tech-docker.svg" alt="Docker" height="38" />
+</p>
+
+Automatizo verificações com GitHub Actions. Uso Maven para construir projetos Java, JUnit e Testcontainers nos testes, Playwright para testar fluxos no navegador e PyInstaller para distribuir aplicações Python.
 
 <details>
   <summary><b>Em estudo e aprofundamento</b></summary>
-  <p><img src="assets/pixel/tech-java.svg" alt="Java" height="38" /></p>
-  <p>Estudo Java, orientação a objetos e segurança da informação. Também aprofundo meus conhecimentos em engenharia de software e avaliação de modelos.</p>
+  <p>Aprofundo meus estudos em orientação a objetos, segurança da informação, engenharia de software e avaliação de modelos.</p>
+  <p>Também tenho familiaridade com R e MySQL.</p>
 </details>
 
 <h2><img src="assets/pixel/interface/projetos.svg" alt="Projetos selecionados" height="38" /></h2>

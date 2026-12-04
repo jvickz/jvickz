@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="38" viewBox="0 0 108 38" shape-rendering="crispEdges" role="img" aria-label="Docker"><title>Docker</title>
+<path fill="#101020" d="M4 0h100v2h2v2h2v30h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2z"/>
+<path fill="#43594a" d="M4 2h100v2h2v29h-2v2H4v-2H2V4h2z"/>
+<path fill="#202039" d="M4 4h100v27h-2v2H4z"/>
+<path fill="#283d3e" d="M4 4h31v29H4z"/>
+<path fill="#c0ee78" d="M4 4h31v2H4z M35 9h1v19h-1z"/>
+<g transform="translate(8 7) scale(1.5)" fill-rule="evenodd"><path fill="#80c7ff" d="M1 6h2v2H1z M4 6h2v2H4z M7 6h2v2H7z M10 6h2v2h-2z M4 3h2v2H4z M7 3h2v2H7z M7 0h2v2H7z"/><path fill="#41a7ea" d="M0 9h11V8h2V5h1v2h2v2h-2v1h-2v2h-2v1H8v1H4v-1H2v-1H1v-1H0z"/><path fill="#1d4564" d="M3 10h1v1H3z"/></g>
+<path transform="translate(41 11) scale(2)" fill="#f7f3ff" d="M0 0h3v1h-3zM15 0h2v1h-2zM0 1h2v1h-2zM3 1h1v1h-1zM15 1h2v1h-2zM0 2h2v1h-2zM3 2h1v1h-1zM6 2h2v1h-2zM11 2h3v1h-3zM15 2h2v1h-2zM18 2h1v1h-1zM21 2h3v1h-3zM25 2h4v1h-4zM0 3h2v1h-2zM3 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM11 3h1v1h-1zM13 3h1v1h-1zM15 3h3v1h-3zM21 3h1v1h-1zM23 3h1v1h-1zM26 3h3v1h-3zM0 4h2v1h-2zM3 4h1v1h-1zM5 4h2v1h-2zM8 4h1v1h-1zM10 4h2v1h-2zM15 4h3v1h-3zM20 4h4v1h-4zM26 4h1v1h-1zM0 5h2v1h-2zM3 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM11 5h1v1h-1zM13 5h1v1h-1zM15 5h3v1h-3zM21 5h1v1h-1zM26 5h1v1h-1zM0 6h3v1h-3zM6 6h2v1h-2zM11 6h3v1h-3zM15 6h2v1h-2zM18 6h1v1h-1zM21 6h3v1h-3zM25 6h3v1h-3z"/>
+</svg>

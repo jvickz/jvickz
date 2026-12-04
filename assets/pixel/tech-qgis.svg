@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="38" viewBox="0 0 88 38" shape-rendering="crispEdges" role="img" aria-label="QGIS"><title>QGIS</title>
+<path fill="#101020" d="M4 0h80v2h2v2h2v30h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2z"/>
+<path fill="#1d4d63" d="M4 2h80v2h2v29h-2v2H4v-2H2V4h2z"/>
+<path fill="#202039" d="M4 4h80v27h-2v2H4z"/>
+<path fill="#25405a" d="M4 4h31v29H4z"/>
+<path fill="#65e7ee" d="M4 4h31v2H4z M35 9h1v19h-1z"/>
+<g transform="translate(8 7) scale(1.5)" fill-rule="evenodd"><path fill="#99d968" d="M4 1h7v1h2v2h1v7h-1v2h-2v1H4v-1H2v-2H1V4h1V2h2z M5 4v1H4v5h1v1h5v-1h1V5h-1V4z"/><path fill="#f8bf58" d="M8 8h3v2h2v2h2v3h-3v-2h-2v-2H8z"/></g>
+<path transform="translate(41 9) scale(2)" fill="#f7f3ff" d="M1 0h2v1h-2zM6 0h3v1h-3zM11 0h3v1h-3zM16 0h3v1h-3zM1 1h1v1h-1zM3 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM12 1h1v1h-1zM15 1h2v1h-2zM18 1h1v1h-1zM0 2h2v1h-2zM3 2h1v1h-1zM5 2h2v1h-2zM12 2h1v1h-1zM15 2h2v1h-2zM0 3h2v1h-2zM3 3h1v1h-1zM5 3h2v1h-2zM8 3h1v1h-1zM12 3h1v1h-1zM16 3h3v1h-3zM0 4h2v1h-2zM3 4h1v1h-1zM5 4h2v1h-2zM8 4h1v1h-1zM12 4h1v1h-1zM18 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM12 5h1v1h-1zM15 5h2v1h-2zM18 5h1v1h-1zM1 6h2v1h-2zM6 6h3v1h-3zM11 6h3v1h-3zM16 6h3v1h-3zM3 7h1v1h-1zM3 8h1v1h-1z"/>
+</svg>
